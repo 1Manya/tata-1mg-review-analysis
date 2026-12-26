@@ -45,4 +45,5 @@ Which problem should be investigated first?
 Check these findings against company data: promised vs actual delivery time, cancellations, refunds and lab report time.
 
 ## Power BI dashboard
-Screenshot: add `dashboard.png` here after building it.
+![Uploading image.png…]()
+
