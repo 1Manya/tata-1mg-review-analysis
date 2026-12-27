@@ -11,6 +11,10 @@ Which problem should be investigated first?
 - File: `data/tata_1mg_reviews.xlsx`
 - Collection and tagging were done with the help of an AI tool
 
+## Power BI dashboard
+<img width="2004" height="1095" alt="imgg" src="https://github.com/user-attachments/assets/00a7037f-681e-4d90-b51d-4b36539c1236" />
+
+
 ## Findings
 
 | Problem | Reviews | Share |
@@ -44,6 +48,4 @@ Which problem should be investigated first?
 ## Next step
 Check these findings against company data: promised vs actual delivery time, cancellations, refunds and lab report time.
 
-## Power BI dashboard
-![Uploading image.png…]()
 
